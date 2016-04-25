@@ -2,7 +2,7 @@
 
 These commands allow you to generate a new Java Keytool keystore file, create a CSR, and import certificates. Any root or intermediate certificates will need to be imported before importing the primary certificate for your domain.
 
-**    Generate a Java keystore and key pair**
+    **Generate a Java keystore and key pair**
 
     `keytool -genkey -alias mydomain -keyalg RSA -keystore keystore.jks -keysize 2048`
     Generate a certificate signing request (CSR) for an existing Java keystore
