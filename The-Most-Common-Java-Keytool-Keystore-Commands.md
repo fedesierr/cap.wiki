@@ -8,13 +8,13 @@ These commands allow you to generate a new Java Keytool keystore file, create a 
 Generate a certificate signing request (CSR) for an existing Java keystore
 
     `keytool -certreq -alias mydomain -keystore keystore.jks -file mydomain.csr`
-    Import a root or intermediate CA certificate to an existing Java keystore
+Import a root or intermediate CA certificate to an existing Java keystore
 
     `keytool -import -trustcacerts -alias root -file Thawte.crt -keystore keystore.jks`
-    Import a signed primary certificate to an existing Java keystore
+Import a signed primary certificate to an existing Java keystore
 
     `keytool -import -trustcacerts -alias mydomain -file mydomain.crt -keystore keystore.jks`
-    Generate a keystore and self-signed certificate (see How to Create a Self Signed Certificate using Java Keytool for more info)
+Generate a keystore and self-signed certificate (see How to Create a Self Signed Certificate using Java Keytool for more info)
 
     `keytool -genkey -keyalg RSA -alias selfsigned -keystore keystore.jks -storepass password -validity 360 -keysize 2048`
 
@@ -22,10 +22,10 @@ Generate a certificate signing request (CSR) for an existing Java keystore
 
 If you need to check the information within a certificate, or Java keystore, use these commands.
 
-    Check a stand-alone certificate
+**Check a stand-alone certificate**
 
     `keytool -printcert -v -file mydomain.crt`
-    Check which certificates are in a Java keystore
+Check which certificates are in a Java keystore
 
     `keytool -list -v -keystore keystore.jks`
     Check a particular keystore entry using an alias
